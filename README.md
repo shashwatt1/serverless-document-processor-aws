@@ -1,18 +1,26 @@
 # Serverless Document Processing API (AWS)
 
-This project implements an event-driven serverless document processing pipeline using AWS.
+## Overview
+This project implements an event-driven serverless document processing system using AWS Lambda, API Gateway, and Amazon S3.
+
+The system accepts document upload requests through an API endpoint, stores files securely in S3, and triggers downstream processing using Lambda. Execution logs are monitored using CloudWatch.
 
 ## Architecture
 
 Client → API Gateway → Upload Lambda → S3 → Processing Lambda → CloudWatch
 
-## Services Used
+## AWS Services Used
 
 - AWS Lambda
 - API Gateway
 - Amazon S3
-- IAM
-- CloudWatch
+- IAM Roles
+- CloudWatch Logs
+
+## Tech Stack
+
+- Python
+- Boto3
 
 ## Status
 
